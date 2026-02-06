@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* montserret font family */
+*{margin: 0px; padding: 0px; box-sizing: border-box;}
+body{
+  font-family: "Lato", sans-serif;
+  font-optical-sizing: auto;
+  background: #f5f2f2;
+  color: rgba(0,0,0,0.9);
+  overflow-x: hidden;
+}
+
+/* ::-webkit-scrollbar{width: 8px !important;height: 8px !important;}
+::-webkit-scrollbar-thumb{background: #ccc;}
+::-webkit-scrollbar-track{background: #ff5252;} */
+.container{width: 90%; margin: auto;}
+.bg-org{background: #ff5252;}
+.btn-lg{font-size: 19px; padding: 10px 20px !important;}
+.btn-sm{font-size: 12px !important; padding: 5px 20px !important;}
+.btn-border {
+  background: #fff !important;
+  border: 1px solid #ff5252 !important;
+  color: #000 !important;
+  transition: all 0.3s ease;
+}
+
+.btn-border:hover {
+  background: #000 !important;
+  color: #fff !important;
+  border: 1px solid #ff5252;
+}
+.link:hover{
+ color: #ff5252;
+}
+.MuiBadge-badge{background: #ff5252 !important;}
+
+nav ul button{text-transform: capitalize !important;   color: rgba(0,0,0,0.7) !important;}
+nav ul button:hover{text-transform: capitalize !important;   color: #ff5252 !important;}
+
+nav ul button:hover.MuiButtonBase-root{background: rgba(0,0,0,0.1) !important;}
+
+.SliderHomea{overflow: inherit !important;}
+
+.swiper-button-prev,.swiper-button-next{display: flex; align-items: center;justify-content: center; background: #fff; border-radius: 100%; width: 45px;height: 45px; min-width: 45px; box-shadow: 0 1px 3px #0000001f, 0 1px 2px #0000001f !important}
+
+.swiper-button-prev:after,.swiper-button-next:after{font-size: 30px !important; color: #000;}
+
+.HomeCatSlider .container .item:hover{background-color: white; border: none; transition: background-color 0.1s ease;}
+/* .HomeCatSlider .container .item img{transition: transform 0.3s ease-in;}
+.HomeCatSlider .container .item img:hover{transform: scale(1.05);} */
+.btn-org{background: #ff5252 !important; color: #fff !important; font-weight: 500; font-size: 16px; padding: 7px 20px !important;} 
+.btn-org:hover{background: #000 !important;}
+.HomeCatSlider .swiper-button-prev, .HomeCatSlider .swiper-button-next{width: 30px;height: 30px; min-width: 30px;}
+.HomeCatSlider .swiper-button-prev:after, .HomeCatSlider .swiper-button-next:after{font-size: 14px !important;}
+
+.HomeCatSlider .swiper-button-prev:hover, .HomeCatSlider .swiper-button-next:hover{background-color: #ff5252 !important;}
+.HomeCatSlider .swiper-button-prev:hover::after, .HomeCatSlider .swiper-button-next:hover::after{color: #f5f2f2;}
+
+
+.mySwiper .swiper-button-prev, .mySwiper .swiper-button-next{width: 30px;height: 30px; min-width: 30px;}
+.mySwiper .swiper-button-prev:after, .mySwiper .swiper-button-next:after{font-size: 14px !important;}
+
+.mySwiper .swiper-button-prev:hover, .mySwiper .swiper-button-next:hover{background-color: #ff5252 !important;}
+.mySwiper .swiper-button-prev:hover::after, .mySwiper .swiper-button-next:hover::after{color: #f5f2f2;}
+
+.MuiTabs-indicator{background-color: #ad2929 !important;}
+footer form input::placeholder{font-size: 14px;}
+.css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.Mui-checked, .css-imrjgg-MuiButtonBase-root-MuiCheckbox-root.MuiCheckbox-indeterminate {
+    color: #ff5252 !important;
+}
+/* .HomeSliderV2 .swiper-pagination-bullet-active {background: #ff5252} */
+.HomeSliderV2 .swiper-slide-active .info{ right: 0px !important; opacity: 1;}
+.HomeSliderV2 .swiper-slide-active .info h4{ right: 0px !important; opacity: 1;}
+.HomeSliderV2 .swiper-slide-active .info h3{ right: 0px !important; opacity: 1;}
+.HomeSliderV2 .swiper-slide-active .info h2{ right: 0px !important; opacity: 1;}
+.HomeSliderV2 .swiper-slide-active .info .btn_{ bottom: 0px !important; opacity: 1;}
+
+.HomeCatSlider .info h4{transition-duration: 2s;}
+.HomeCatSlider .info h2{transition-duration: 3s;}
+.HomeCatSlider .info h3{transition-duration: 4s;}
+.HomeCatSlider .info .btn_{transition-duration: 1.2s;}
+/* Swiper Styling for Vertical Zoom Thumbnail */
+.zoomProductsSliderThumbs .swiper-wrapper {
+  height: auto !important;
+}
+
+.zoomProductsSliderThumbs .swiper-slide .item {
+  margin-bottom: 8px;
+}
+
+.zoomProductsSliderThumbs .swiper-slide:last-child .item {
+  margin-bottom: 0;
+}
+
+.zoomProductsSliderThumbs .swiper-button-next,
+.zoomProductsSliderThumbs .swiper-button-prev {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  width: 100% !important;
+  height: 30px !important;
+  border-radius: 0;
+  background: #fff;
+  color: #333;
+  z-index: 10;
+}
+
+.zoomProductsSliderThumbs .swiper-button-next {
+  bottom: 0 !important;
+  top: auto !important;
+  right: 0 !important;
+  left: 0 !important;
+}
+
+.zoomProductsSliderThumbs .swiper-button-prev {
+  top: 0 !important;
+  bottom: auto !important;
+  right: 0 !important;
+  left: 0 !important;
+  margin-top: -4px;
+}
+
+.zoomProductsSliderThumbs .swiper-button-next:hover,
+.zoomProductsSliderThumbs .swiper-button-prev:hover {
+  background-color: #ff5252 !important;
+}
+
+.zoomProductsSliderThumbs .swiper-button-next:hover::after,
+.zoomProductsSliderThumbs .swiper-button-prev:hover::after {
+  color: #f5f2f2 !important;
+}
+
+.zoomProductsSliderThumbs .swiper-button-next::after,
+.zoomProductsSliderThumbs .swiper-button-prev::after {
+  transform: rotate(-90deg);
+}
+
+/* Hide Swiper's default lock state */
+.swiper-button-lock {
+  display: none !important;
+}
+
+.zoomProductsSliderThumbs .item {
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.zoomProductsSliderThumbs .item.active-thumb {
+  opacity: 1;
+  border-color: #a1a1aa;
+}
+
+.productContent .actions button{min-width: 40px !important; height: 30px !important; border: 1px solid rgba(0,0,0,0.1) !important; color: rgba(0,0,0,0.7) !important;}
+/* input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button{
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+} */
+
+.cardPanel .MuiPaper-root{width: 400px; overflow: hidden;}
+#size-menu .MuiButtonBase-root{font-size: 12px !important;}
+
+.itpBox input {
+  border: 1px solid rgba(0, 0, 0, 0.3) !important;
+  outline: none !important;
+  border-radius: 4px;
+  width: 45px;
+  height: 45px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.itpBox input:focus {
+  border: 1px solid rgba(0, 0, 0, 0.7) !important;
+}
+
+.itpBox .container {
+  height: 90vh;
+  display: flex;
+}
+.myAccountTabs li a {
+  position: relative;
+  display: block;
+}
+
+.myAccountTabs li a::before {
+  content: '';
+  width: 2px;
+  height: 50%;
+  position: absolute;
+  top: 50%;
+  left: 0px;
+  opacity: 0;
+  background: #ff5252;
+  transition: all 0.3s ease-in-out;
+  transform: translateY(-50%);
+}
+
+.myAccountTabs li a.active::before {
+  height: 100%;
+  opacity: 1;
+  top: 0px;
+  transform: none;
+}
+
+.myAccountTabs li a.active button svg {
+  color: #ff5252 !important;
+  opacity: 1;
+}
+
+button .MuiButtonBase-root {
+  width: 30px !important;
+  height: 30px !important;
+}
